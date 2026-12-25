@@ -16,13 +16,11 @@
 ---
 
 <p align="center">
-  <img src="gifs/blinkiesCafe-5o.gif">
   <img src="gifs/firefoxnow.gif">
   <img src="gifs/linux.gif">
   <img src="gifs/gnubanner.gif">
   <img src="gifs/nix-powered.gif">
   <img src="gifs/void-button-anim.gif">
-  <img src="gifs/newlambda.gif">
   <img src="gifs/rewrite-it-in-rust.gif">
   <img src="gifs/tor.gif">
   <img src="gifs/vim-exit.gif">
