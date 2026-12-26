@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://ascii.rest/svg/void-linux.dark.svg"
-       width="260"
+       width="250"
        alt="Void Linux">
   <img src="https://ascii.rest/svg/nixos.dark.svg"
        width="280"
